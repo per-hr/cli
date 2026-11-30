@@ -26,7 +26,7 @@ npx perhr@latest desktop
 
 ## A Client's Own Payment Details
 
-By default every client's invoices show your payment details from per.hr (Configure → Get Paid). A client can have its own instead, such as a different bank account. `perhr client add` asks, in your own terminal, whether the new client uses your defaults; answer no to enter its own. `perhr client edit <client> --payment` changes them later, and `perhr client show` says which set applies. These are typed at the keyboard only: when Claude Code or a script runs perhr, it never asks for them or shows them, the same as rates. Or use Edit Client → Payment Details in per.hr.
+By default every client's invoices show your payment details from per.hr (Configure → Get Paid). A client can use Custom details instead, such as a different bank account. `perhr client add` asks, in your own terminal, whether the new client uses your defaults; answer no to enter custom ones. `perhr client edit <client> --payment` changes them later, and `perhr client show` says which set applies. These are typed at the keyboard only: when Claude Code or a script runs perhr, it never asks for them or shows them, the same as rates. Or use Edit Client → Payment Details (Default or Custom) in per.hr.
 
 ## Commands
 
@@ -44,6 +44,7 @@ By default every client's invoices show your payment details from per.hr (Config
 | `perhr workspace use <name>` | Choose the workspace for folders that aren't linked |
 | `perhr client list`, `add`, `show`, `edit`, `emails`, `archive` | Clients, their addresses and how AI work is billed |
 | `perhr project list`, `add` | Projects |
+| `perhr handoff --project [<name>]` | A project's history as plain text for a new Claude conversation (hours only, no money) |
 | `perhr repo list`, `link` | Which project each code folder records to |
 | `perhr time list`, `log` | Time |
 | `perhr plan list`, `add` | Plan items |
