@@ -11,7 +11,7 @@ import { exitCodeOf, ApiError } from "../lib/api.js";
 
 const bin = fileURLToPath(new URL("../bin/perhr.js", import.meta.url));
 const home = mkdtempSync(join(tmpdir(), "perhr-"));
-const run = (...args) => spawnSync(process.execPath, [bin, ...args], { env: { ...process.env, PERHR_HOME: home, PERHR_KEY: "", PERHR_API: "http://127.0.0.1:9" }, encoding: "utf8" });
+const run = (...args) => spawnSync(process.execPath, [bin, ...args], { env: { ...process.env, PERHR_HOME: home, PERHR_KEY: "", PERHR_API: "http://127.0.0.1:9", PERHR_DEV: "1" }, encoding: "utf8" });
 
 test("flags and positionals", () => {
   assert.deepEqual(parseArgs(["client", "add", "Halcyon", "--email", "ap@halcyon.coffee", "--dry-run", "--basis=agreed"]), {
