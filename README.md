@@ -77,6 +77,8 @@ Claude Code runs commands without a keyboard, so `perhr` never asks a question t
 perhr setup --step clients --name "Halcyon Coffee Roasters" --email ap@halcyon.coffee --basis time --project Website
 ```
 
+For your own project, with no client (a product you build first and sell versions of later): `perhr setup --step clients --internal --project "My SaaS Starter"`. `perhr project add <name>` without `--client` makes one too.
+
 Rates are typed at the keyboard. A command Claude runs can't set or change a rate; run that one yourself in a terminal (or with `!` in Claude Code).
 
 When Claude runs a `perhr` command, its output enters the conversation. Typing `perhr` yourself keeps it out.
