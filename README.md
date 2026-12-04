@@ -55,6 +55,7 @@ By default every client's invoices show your payment details from per.hr (Config
 | `perhr timesheets`, `approve`, `send-back`, `reopen`, `submit`, `withdraw` | The week's timesheets |
 | `perhr pay`, `pay file`, `pay open` | What's due, the PayPal payouts file to upload yourself, and the Pay page |
 | `perhr start`, `pause`, `resume`, `end`, `done`, `note` | The session in this folder |
+| `perhr loop queue AUD-329..AUD-336` | A loop's Plan items in order, for "Loop n of m" and "Next" (or a comma list) |
 | `perhr statusline` | One line for Claude Code's status line |
 
 Every command takes `--json`. Writes take `--dry-run`.
