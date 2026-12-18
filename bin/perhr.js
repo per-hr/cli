@@ -4,7 +4,7 @@ import { COMMANDS, SESSION, session } from "../lib/commands.js";
 import { closeQuestions, cyan, dim, err, out, parseArgs, red, typed, UsageError } from "../lib/ui.js";
 import { maybeCheck, notice, updateCommand } from "../lib/update.js";
 
-const HELP = `perhr ${VERSION}: bill clients for your Claude Code and Codex work, from the terminal
+const HELP = `perhr ${VERSION}: bill clients for your Claude Code, Codex and Grok Build work, from the terminal
 
 Get started
   npx perhr setup            Set up per.hr for AI, step by step
@@ -50,7 +50,7 @@ Any agent (a bot, a script, any agent with no per.hr hooks) reports its own work
 
 Every command takes --json. Writes take --dry-run. Rates are typed at the keyboard.
 Sends are approved in your browser on per.hr; --test sends a copy to you only.
-Docs: ${"https://per.hr/docs/claude-code"} · Codex: ${"https://per.hr/ai/codex"} · Any agent: ${"https://per.hr/docs/agent-report"}`;
+Docs: ${"https://per.hr/docs/claude-code"} · Codex: ${"https://per.hr/ai/codex"} · Grok Build: ${"https://per.hr/ai/grok-build"} · Any agent: ${"https://per.hr/docs/agent-report"}`;
 
 async function main() {
   const argv = process.argv.slice(2);
