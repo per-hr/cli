@@ -56,7 +56,7 @@ By default every client's invoices show your payment details from per.hr (Config
 | `perhr time list`, `log` | Time |
 | `perhr plan list`, `add` | Plan items |
 | `perhr review` | Review: `confirm`, `dismiss`, `undo` |
-| `perhr invoice list`, `new`, `preview`, `open`, `send`, `remind`, `mark-sent`, `mark-paid` | Invoices (`open` shows it in per.hr, with the PDF) |
+| `perhr invoice list`, `new`, `preview`, `open`, `send`, `remind`, `mark-sent`, `mark-paid` | Invoices (`open` shows it in per.hr, with the PDF; `mark-paid` records a payment for what's still owed) |
 | `perhr estimate list`, `preview`, `open`, `send` | Estimates |
 | `perhr team list`, `invite`, `cancel`, `role`, `hours`, `remove` | A team's people and invites (owners and admins change them) |
 | `perhr timesheets`, `approve`, `send-back`, `reopen`, `submit`, `withdraw` | The week's timesheets |
