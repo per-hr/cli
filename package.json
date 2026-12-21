@@ -1,6 +1,6 @@
 {
   "name": "perhr",
-  "version": "0.15.0",
+  "version": "0.15.1",
   "description": "Bill clients for your Claude Code, Codex and Grok Build work, from the terminal.",
   "homepage": "https://per.hr/ai",
   "repository": { "type": "git", "url": "git+https://github.com/per-hr/cli.git" },
